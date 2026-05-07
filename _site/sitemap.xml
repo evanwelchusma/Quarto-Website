@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.wasuhdud.org/Quarto-Website/lab_05_site/index.html</loc>
+    <lastmod>2026-05-07T15:08:26.864Z</lastmod>
+  </url>
+  <url>
     <loc>https://www.wasuhdud.org/index.html</loc>
-    <lastmod>2026-04-28T20:47:22.370Z</lastmod>
+    <lastmod>2026-05-07T15:22:23.636Z</lastmod>
   </url>
   <url>
     <loc>https://www.wasuhdud.org/about.html</loc>
-    <lastmod>2026-04-28T20:46:21.367Z</lastmod>
+    <lastmod>2026-05-07T15:22:23.569Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.wasuhdud.org/Quarto-Website/lab_05_site/about.html</loc>
+    <lastmod>2026-05-07T15:08:26.804Z</lastmod>
   </url>
 </urlset>
